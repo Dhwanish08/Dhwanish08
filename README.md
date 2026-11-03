@@ -7,8 +7,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhwanish/">LinkedIn</a>
-  ·
-  <a href="mailto:">Email</a>
 </p>
 
 ---
