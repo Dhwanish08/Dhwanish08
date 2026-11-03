@@ -1,100 +1,77 @@
-
 <h1 align="center">Dhwanish Desai</h1>
 
 <p align="center">
-  <strong>Applied AI & GenAI Engineering Intern Candidate</strong>
-  <br />
-  Building AI applications, LLM workflows, and reliable backend systems.
+  <strong>Applied AI / GenAI Engineering</strong><br />
+  B.Tech CSE (AI–ML), Adani University · Class of 2027
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dhwanish/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Dhwanish08">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/dhwanish/">LinkedIn</a>
+  ·
+  <a href="mailto:">Email</a>
 </p>
 
 ---
 
 ## About
 
-I'm a Computer Science and Engineering undergraduate specializing in AI–ML at Adani University, graduating in 2027.
+I’m a Computer Science undergraduate interested in building practical AI systems and software. My work spans machine learning, computer vision, LLM applications, retrieval pipelines, and backend development.
 
-I'm interested in building practical AI systems end to end — from machine learning and retrieval pipelines to backend APIs and intelligent workflows. I enjoy understanding how these systems work, evaluating their limitations, and making them more reliable.
+I enjoy taking projects from experimentation to working implementations, with an emphasis on understanding system behaviour, evaluating limitations, and writing maintainable code.
 
-- **Focus:** Applied AI, Generative AI, and backend engineering
-- **Exploring:** RAG security, retrieval quality, and AI workflow orchestration
-- **Experience:** Full-Stack Engineering Intern at Brandly
-- **Currently building:** Projects that combine AI engineering with practical evaluation
+- **Focus:** Applied AI, Generative AI, and ML engineering
+- **Interests:** LLM applications, RAG reliability, computer vision, and backend systems
+- **Currently exploring:** Robustness and security in retrieval-augmented systems
 
 ## Technical Skills
 
-| Area | Technologies |
+| Area | Tools and technologies |
 |---|---|
 | Languages | Python, JavaScript, SQL, Java, C++ |
-| AI / ML | PyTorch, Machine Learning, Deep Learning, NLP |
-| Computer Vision | OpenCV, MediaPipe |
-| GenAI | LangGraph, LLM applications, RAG |
+| AI / ML | PyTorch, scikit-learn, machine learning, deep learning |
+| Computer Vision | OpenCV, MediaPipe, MobileNetV2 |
+| GenAI | LLM applications, RAG, LangGraph |
 | Backend | FastAPI, REST APIs, PostgreSQL, MongoDB |
-| Tools | Git, GitHub, Jupyter Notebook, Google Colab |
+| Tools | Git, GitHub, Jupyter, Google Colab |
 
-## Featured Projects
-
-### RAG Security Evaluation — In Progress
-
-An experimental project investigating how adversarial documents can influence retrieval-augmented generation (RAG) systems.
-
-- Established a clean RAG baseline and a question set for evaluation.
-- Working toward measuring attack success across different poisoning strategies.
-- Planned evaluation of defensive techniques and their effect on clean-answer quality.
-
-**Status:** Baseline complete; attack and defense experiments in progress.
-
-**Technologies:** Python, embeddings, vector retrieval, LLM inference.
-
-[Repository](https://github.com/Dhwanish08/RAG-Corpus)
-
-### Threshold — Urban Development & Service Gap Analysis
-
-A geospatial platform designed to identify urban service gaps and potential development hotspots using geographic data and machine learning.
-
-- Collaborated with a five-member team as team leader.
-- Worked on integrating geospatial data processing, a backend API, and a web interface.
-- Designed around data-driven identification and prioritization of urban development needs.
-
-**Technologies:** React, FastAPI, MongoDB, Google Earth Engine.
-
+## Selected Projects
 
 ### Vision-Based Virtual Mouse
+A computer-vision application that uses hand gestures to control mouse interactions.
 
-A computer-vision project for controlling mouse interactions through hand gestures.
+- Built a hand-gesture recognition pipeline using computer vision and deep learning.
+- Worked with a dataset of 39,890 images.
+- Connected gesture predictions to real-time mouse controls.
 
-- Developed a gesture-recognition pipeline using computer vision and deep learning.
-- Worked with a dataset of 39,890 images for hand-gesture recognition.
-- Integrated gesture predictions with real-time system controls.
+**Stack:** Python, PyTorch, MobileNetV2, MediaPipe, OpenCV
 
-**Technologies:** Python, PyTorch, MobileNetV2, MediaPipe, OpenCV.
+[View repository](https://github.com/Dhwanish08/vision-based-virtual-mouse)
 
-[Repository](https://github.com/Dhwanish08/vision-based-virtual-mouse)
+### Satellite Image-Based Water Body Detection
+A remote-sensing project exploring water-body segmentation from satellite imagery.
+
+- Built an image-processing pipeline using satellite images and corresponding ground-truth masks.
+- Compared an intensity-thresholding baseline with a pixel-wise Random Forest classifier.
+- Reported mean IoU scores of 0.2312 for thresholding and 0.2848 for Random Forest in the documented experiment.
+
+**Stack:** Python, OpenCV, NumPy, scikit-learn
+
+[View repository](https://github.com/Dhwanish08/Satellite-water-body-detection)
 
 ## Experience
 
 **Full-Stack Engineering Intern — Brandly**  
 *2026 · Remote*
 
-Contributed to an AI-powered lead-intelligence SaaS application involving frontend development, backend services, and workflow automation.
-
-Detailed responsibilities and implementation highlights will be added as the experience section is finalized.
+Contributed to the development of an AI-powered lead-intelligence SaaS application, working across frontend and backend engineering.
 
 ## Education
 
-**B.Tech in Computer Science and Engineering (AI–ML)**  
+**B.Tech, Computer Science and Engineering (AI–ML)**  
 Adani University · Expected 2027
 
 ---
 
 <p align="center">
-  <em>Interested in practical AI engineering, thoughtful experimentation, and building useful software.</em>
+  <em>Building, learning, and experimenting with practical AI systems.</em>
 </p>
