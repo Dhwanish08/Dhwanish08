@@ -32,7 +32,6 @@ An experimental benchmark studying how malicious documents can manipulate answer
 
 **Python · RAG · Embeddings · Vector Retrieval · LLM Evaluation**
 
-*Research repository is not public.*
 
 ### [Vision-Based Virtual Mouse](https://github.com/Dhwanish08/vision-based-virtual-mouse)
 A real-time hand-gesture interface for controlling mouse interactions, built with computer vision and a deep-learning gesture classifier. Worked with a dataset of 39,890 images.
