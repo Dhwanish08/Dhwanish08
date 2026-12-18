@@ -22,7 +22,7 @@ A tool-using coding agent that turns natural-language tasks into code execution 
 
 **Python · FastAPI · Gemini API · Docker · Pydantic**
 
-### RAG Corpus Poisoning & Defense Evaluation
+### [RAG Corpus Poisoning & Defense Evaluation](https://github.com/Dhwanish08/RAG-Corpus)
 An experimental benchmark studying how malicious documents can manipulate answers in a retrieval-augmented generation system, and how ingestion and retrieval defenses respond.
 
 - Built a local testbed using 125 Wikipedia articles, 3,799 chunks, and 50 factual questions.
